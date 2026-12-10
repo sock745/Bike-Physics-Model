@@ -63,13 +63,13 @@
 
 <section class="band b2" id="mountain">
   <div class="wrap">
-    <div class="lbl"><span class="n">02</span><span class="t">Mountain bike</span></div>
+    <div class="lbl"><span class="n">02</span><span class="t">MTB</span></div>
     <div class="intro rv">
-      <p class="lead">A trail and all-mountain bike with a Horst-link four-bar rear end, where a rocker drives a vertically mounted shock and the rear axle follows a near-vertical, arced path. We are designing toward about 120% anti-squat, 70% anti-rise, a 2.6 leverage ratio, and pedal kickback of 3° in the largest cog and 11° in the smallest. These are targets, so the finished bike will land close to them rather than exactly on them.</p>
+      <p class="lead">A trail and all-mountain bike with a Horst-link four-bar rear end, where a rocker drives a vertically mounted shock and the rear axle follows a near-vertical, arced path.</p>
       <a class="btn" href="https://github.com/sock745/Bike-Physics-Model">Model code</a>
     </div>
     <div class="stage rv">
-      <div class="ghost" aria-hidden="true">Mountain<br>Bike</div>
+      <div class="ghost" aria-hidden="true">MTB</div>
       <div class="fig ink draw" id="mtb-fig"></div>
       <div class="hs l" style="left:39.2%;top:39.5%"><button type="button" aria-expanded="false" aria-label="Rear suspension" data-n="1">+</button><span class="tip">Rocker link driving a vertical shock</span></div>
       <div class="hs" style="left:20.1%;top:63.3%"><button type="button" aria-expanded="false" aria-label="Drivetrain" data-n="2">+</button><span class="tip">1×12 drivetrain with our own sprockets and an electronic rear derailleur</span></div>
@@ -88,6 +88,18 @@
       <dt>Geometry</dt><dd>Set by our steering and stability model</dd>
       <dt>Status</dt><dd>In design</dd>
     </dl>
+
+    <h3 class="sub">Suspension targets</h3>
+    <table class="targets rv">
+      <thead><tr><th>Parameter</th><th>Target</th></tr></thead>
+      <tbody>
+        <tr><td>Anti-squat</td><td>120%</td></tr>
+        <tr><td>Anti-rise</td><td>70%</td></tr>
+        <tr><td>Leverage ratio</td><td>2.6</td></tr>
+        <tr><td>Pedal kickback</td><td>3° in the largest cog, 11° in the smallest</td></tr>
+      </tbody>
+    </table>
+    <p class="small">These are design goals. The finished bike will land close to them rather than exactly on them.</p>
 
     <div class="rig" id="rig">
       <div class="stage2"><svg viewBox="-860 -560 1120 940" role="img" aria-label="Rear suspension linkage moving through its travel"></svg></div>
