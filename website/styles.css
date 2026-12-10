@@ -133,7 +133,7 @@ html.js .lbl:not(.in)::after { transform: scaleX(0); }
 .ink .hub, .ink .bb, .ink .ring { stroke-width: 5; }
 .ink .tube { stroke-width: 14; }
 .ink .post, .ink .stay { stroke-width: 10; }
-.ink .stem { stroke-width: 12; }
+.ink .stem { stroke-width: 12; stroke-linejoin: round; }
 .ink .hbar { stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
 .ink .hood { stroke-width: 12; stroke-linecap: round; }
 .ink .lever { stroke: #7A7878; stroke-width: 5; stroke-linecap: round; }
